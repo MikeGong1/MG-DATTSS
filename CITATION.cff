@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original papers listed in the README."
+type: software
+title: "MGDATTSS"
+authors:
+  - name: "MikeGong1"
+repository-code: "https://github.com/MikeGong1/MGDATTSS"
+commit: "a25aee2a4f5b27c0bd840e0cbdbe4cde12e3b1da"
+url: "https://github.com/MikeGong1/MGDATTSS/tree/a25aee2a4f5b27c0bd840e0cbdbe4cde12e3b1da"
