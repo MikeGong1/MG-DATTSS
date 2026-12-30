@@ -1,4 +1,4 @@
-# MGDATTSS
+# MG-DATTSS
 
 Add a streaming C++ implementation of DTUI quantification
 

@@ -4,9 +4,9 @@ message: |
   Zhao et al. Pan-cancer transcriptome analysis reveals widespread regulation through alternative tandem transcription initiation. Science Advances, 2024.
   https://doi.org/10.1126/sciadv.adl5606
 type: software
-title: "MGDATTSS"
+title: "MG-DATTSS"
 authors:
   - name: "MikeGong1"
-repository-code: "https://github.com/MikeGong1/MGDATTSS"
-commit: "a25aee2a4f5b27c0bd840e0cbdbe4cde12e3b1da"
-url: "https://github.com/MikeGong1/MGDATTSS/tree/a25aee2a4f5b27c0bd840e0cbdbe4cde12e3b1da"
+repository-code: "https://github.com/MikeGong1/MG-DATTSS"
+version: "1.0.0"
+url: "https://github.com/MikeGong1/MG-DATTSS/releases/tag/v1.0.0"
